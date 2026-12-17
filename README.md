@@ -238,9 +238,9 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 ---
 
 **Project status:** Experimental vehicle detection project completed, with four YOLOv8 variants trained and evaluated.
-
 ## 14. Project Reports
 
 The complete project documentation is available in both English and Persian:
 
 - [English Project Report (PDF)](reports/Vehicle_Detection_Report_EN.pdf)
+- [گزارش نهایی پروژه به زبان فارسی (PDF)](reports/Vehicle_Detection_Report_FA.pdf)
