@@ -1,0 +1,36 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Incomplete downloads
+*.part
+*.tmp
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.onnx
+
+# Training logs
+runs/
+wandb/
+
+# Dataset: keep only configuration
+dataset/*
+!dataset/data.yaml
+
+# Outputs: keep report figures and final test results
+outputs/*
+!outputs/report_figures/
+!outputs/test_evaluation/
+
+outputs/test_evaluation/*
+!outputs/test_evaluation/overall_test_results.csv
+!outputs/test_evaluation/per_class_test_results.csv

@@ -1,0 +1,4 @@
+﻿ultralytics==8.4.233
+wandb==0.31.3
+PyYAML==6.0.4
+Pillow==13.0.0
